@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content=".">
+  <title>COME ON KABILAA  Build strength, one session at a time</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a href="#dashboard" class="brand" data-view="dashboard" aria-label="GymTrack dashboard">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+        <span>come on kabila</span><span class="brand-light">track</span><small>TRAINING SYSTEM</small></span>
+      </a>
+      <div class="side-profile" id="sidebarProfile"></div>
+      <div class="nav-caption">WORKSPACE</div>
+      <nav id="mainNav" class="main-nav"></nav>
+      <div class="sidebar-spacer"></div>
+      <div class="side-quote"><span class="quote-mark">“</span><p>Small sessions.<br>Real strength.</p><span class="quote-line"></span><small>YOUR TRAINING, YOUR PACE</small></div>
+      <button class="sidebar-profile-link" data-view="profile" id="sidebarProfileLink" type="button">
+        <span class="avatar-mini" id="sidebarAvatar">A</span><span><strong id="sidebarName">veeran/strong><small>Beginner · Building strength</small></span><span class="side-chevron" aria-hidden="true">↗</span>
+      </button>
+    </aside>
+    <div class="mobile-scrim" id="mobileScrim"></div>
+    <main class="main-panel">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="mobileMenu" type="button" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <div class="topbar-context"><span class="live-dot"></span><span>veerameyy jayam</span><span class="context-divider">/</span><span id="topbarDate"></span></div>
+        <div class="topbar-actions">
+          <button class="icon-button" id="themeToggle" type="button" aria-label="Switch theme" title="Switch theme"></button>
+          <button class="icon-button" id="reminderQuick" type="button" aria-label="Workout reminders" title="Workout reminders"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="notification-dot" id="reminderDot"></span></button>
+          <button class="top-profile" type="button" data-view="profile"><span class="avatar-mini" id="topAvatar">A</span><span id="topName">Athlete</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg></button>
+        </div>
+      </header>
+      <section class="view-heading" id="viewHeading" aria-live="polite"></section>
+      <section class="app-content" id="appContent" tabindex="-1"></section>
+      <footer class="app-footer"><span><span class="footer-mark">◢</span> GYMTRACK <span class="footer-sep">/</span> BUILD AT YOUR PACE</span><span>YOUR DATA STAYS ON THIS DEVICE</span></footer>
+    </main>
+  </div>
+  <dialog id="appDialog" class="app-dialog" aria-labelledby="dialogTitle"><div id="dialogContent"></div></dialog>
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
